@@ -7,6 +7,10 @@
     font-family: "Roboto", sans-serif;
     color:#fff;
 }
+::selection{
+    background:#000;
+    color:white;
+}
 body{
     height:100%;
     width: 100vw;
